@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Properties Namibia</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f2;
+  color: #142438;
+}
+header {
+  background: #102033;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #d4af71;
+}
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+.hero {
+  background:
+    linear-gradient(90deg, rgba(16,32,51,0.95), rgba(16,32,51,0.35)),
+    url('hero.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 150px 7%;
+  min-height: 650px;
+}
+.hero h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  max-width: 750px;
+  margin: 20px 0;
+}
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 650px;
+  color: #e1e7ef;
+}
+.eyebrow {
+  color: #d4af71;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+.btn {
+  display: inline-block;
+  padding: 16px 26px;
+  margin: 12px 8px 0 0;
+  background: #d4af71;
+  color: #102033;
+  text-decoration: none;
+  font-weight: bold;
+  borderr-radius: 4px;
+}
+section {
+  padding: 65px 7%;
+}
+h2 {
+  font-size: 32px;
+  margin-top: 0;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  border-top: 3px solid #d4af71;
+  box-shadow: 0 5px 20px #00000009;
+}
+.card p {
+  line-height: 1.7;
+  color: #566273;
+}
+.price {
+  font-size: 25px;
+  font-weight: bold;
+  color: #94713c;
+}
+.assistant {
+  background: #102033;
+  color: white;
+  text-align: center;
+}
+.assistant p {
+  line-height: 1.8;
+  color: #dce4ed;
+}
+.demo-label {
+  background: #efe5d2;
+  padding: 12px;
+  text-align: center;
+  font-size: 13px;
+}
+footer {
+  background: #091521;
+  color: #bfc9d5;
+  text-align: center;
+  padding: 30px;
+  font-size: 13px;
+</style>
+</head>
+
+<body>
+
+<div class="demo-label">
+  Demonstration website — fictional agency and property listings.
+</div>
+
+<header>
+  <div class="logo">PRIME PROPERTIES NAMIBIA</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Buy</a>
+    <a href="#services">Rent</a>
+    <a href="#services">Sell</a>
+    <a href="#assistant">AI Assistant</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <span class="eyebrow">Discover exceptional living</span>
+  <h1>Your Next Chapter Starts Here.</h1>
+  <p>
+    Discover property opportunities in Namibia.
+    Whether you're buying, renting or selling,
+    we're here to guide you.
+  </p>
+  <a class="btn" href="#properties">Explore Properties</a>
+  <a class="btn" href="#assistant"
+   onclick="if(window.voiceflow?.chat?.open){
+   window.voiceflow.chat.open();
+   return false;
+   }">Meet Alex</a>
+</div>
+
+<section id="services">
+  <h2>Find the Right Property Solution</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Buy a Property</h3>
+      <p>Discover homes that match your lifestyle,
+      preferred location and budget.</p>
+      <a class="btn" href="#assistant">Find a Home</a>
+    </div>
+
+    <div class="card">
+      <h3>Rent a Property</h3>
+      <p>Explore rental opportunities suited to
+      your individual requirements.</p>
+      <a class="btn" href="#assistant">Find a Rental</a>
+    </div>
+
+    <div class="card">
+      <h3>Sell Your Property</h3>
+      <p>Connect with a real estate professional
+      to discuss your property and selling goals.</p>
+      <a class="btn" href="#assistant">Get Started</a>
+    </div>
+  </div>
+</section>
+
+<section id="properties">
+  <span class="eyebrow">Sample portfolio</span>
+  <h2>Featured Properties</h2>
+
+  <div class="cards">
+    <div class="card">
+      <small>FICTIONAL DEMO LISTING</small>
+      <img src="apartment.jpg"
+     alt="Illustrative modern apartment interior"
+     style="width:100%; height:240px;
+     object-fit:cover; border-radius:6px;
+     margin-top:15px;">
+
+<h3>Pioneers Park Apartment</h3>
+      <div class="price">N$7,500 / month</div>
+      <p>2 Bedrooms | 1 Bathroom</p>
+      <p>Open-plan living, fitted kitchen,
+      secure parking and balcony.</p>
+    </div>
+
+    <div class="card">
+      <small>FICTIONAL DEMO LISTING</small>
+      <img src="hero.jpg"
+     alt="Illustrative luxury property"
+     style="width:100%; height:240px;
+     object-fit:cover; border-radius:6px;
+     margin-top:15px;">
+
+<h3>Find Your Ideal Property</h3>
+      <p>Tell our AI assistant your preferred
+      location, property type and budget.</p>
+      <a class="btn" href="#assistant"
+   onclick="if(window.voiceflow?.chat?.open){
+   window.voiceflow.chat.open();
+   return false;
+   }">Get Assistance</a>
+    </div>
+  </div>
+
+  <p>Demo properties are not available for actual booking or viewing.</p>
+</section>
+
+<section class="assistant" id="assistant">
+  <span class="eyebrow">Intelligent property assistance</span>
+  <h2>Meet Alex, Your AI Property Assistant</h2>
+  <p>
+    Available around the clock to answer property
+    questions, understand your requirements and
+    help you submit an enquiry.
+  </p>
+  <p>
+    No waiting. No complicated forms.
+    Just a conversation.
+  </p>
+  <a class="btn" href="#assistant"
+   onclick="if(window.voiceflow?.chat?.open){
+   window.voiceflow.chat.open();
+   return false;
+   }">Chat with Alex Now</a>
+</section>
+
+<footer>
+  <p>Prime Properties Namibia | Windhoek, Namibia</p>
+  <p>Fictional demonstration website.</p>
+  <p>Powered by Concierge Core Media — AI Automation Solutions</p>
+</footer>
+
+<script type="text/javascript">
+  (function(d, t) {
+      var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+      v.onload = function() {
+        window.voiceflow.chat.load({
+          verify: { projectID: '6b088d57ae3b22474e1dfa5d' },
+          url: 'https://general-runtime.voiceflow.com',
+          voice: {
+            url: 'https://runtime-api.voiceflow.com'
+          }
+        });
+      }
+      v.src = 'https://cdn.voiceflow.com/widget-next/bundle.mjs'; v.type = 'text/javascript'; s.parentNode.insertBefore(v, s);
+  })(document, 'script');
+</script>
+
+</body>
+</html>
